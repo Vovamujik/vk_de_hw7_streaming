@@ -1,0 +1,20 @@
+2026-12-17T13:35:56.480+03:00 processing
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision-v1  vacancies       0          30              150             120             rdkafka-bae7b5ed-d082-42bb-a8fa-de1c0b1d04f4 /192.168.112.1  rdkafka
+2026-12-17T13:37:06.476+03:00 paused
+
+Consumer group 'go-decision-v1' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+go-decision-v1  vacancies       0          75              150             75              -               -               -
+2026-12-17T13:39:23.303+03:00 processing
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+go-decision-v1  vacancies       0          105             150             45              rdkafka-fcf466c3-ed39-4b7d-b17b-cb7ac172071f /192.168.112.1  rdkafka
+2026-12-17T13:40:15.957+03:00 finished
+
+Consumer group 'go-decision-v1' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+go-decision-v1  vacancies       0          150             150             0               -               -               -

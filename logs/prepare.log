@@ -1,0 +1,4 @@
+2026-12-17T13:27:53.833+03:00 table=silver.go_vacancies snapshot=1467743939838512568 rows=2751 unique_descriptions=2064
+order=published_at DESC, vacancy_id DESC; selected=150
+2024-09-14 107118795
+2024-09-11 103242934

@@ -1,0 +1,18 @@
+% Подзаголовки, таблицы и подписи к рисункам.
+\usepackage{titlesec}
+\titleformat*{\section}{\Large\bfseries\sffamily}
+\titleformat*{\subsection}{\large\bfseries\sffamily}
+\titleformat*{\subsubsection}{\normalsize\bfseries\sffamily}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small\renewcommand{\arraystretch}{1.15}}
+\usepackage{float}
+\floatplacement{figure}{H}
+\usepackage[font=small,labelfont=bf,labelsep=endash]{caption}
+\setlength{\intextsep}{10pt}
+
+% Длинные строки журналов и примеров JSON.
+\usepackage{fvextra}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines,breakanywhere,fontsize=\footnotesize}
+\ifdefined\Highlighting
+  \RecustomVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\},fontsize=\footnotesize}
+\fi

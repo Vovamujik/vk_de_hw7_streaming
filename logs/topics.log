@@ -1,0 +1,6 @@
+2026-12-17T13:30:30.729+03:00 vacancies partitions 1 low 0 high 0
+2026-12-17T13:30:30.740+03:00 answers partitions 1 low 0 high 0
+Topic: answers	TopicId: 8okubNx1RNanFgUbszJgZw	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1
+Topic: vacancies	TopicId: _MhlG4WPQnuJ0HVzsT4QPA	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: vacancies	Partition: 0	Leader: 1	Replicas: 1	Isr: 1

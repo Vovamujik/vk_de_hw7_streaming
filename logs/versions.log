@@ -1,0 +1,6 @@
+Thu Dec 17 13:31:37 MSK 2026
+Python 3.13.15
+Docker Compose version v5.7.1
+ollama version is 0.18.2
+qwen3:1.7b    8f68893c685c    1.4 GB    1 second ago
+pyiceberg 0.12.0 pyarrow 26.0.1 confluent-kafka 2.16.2

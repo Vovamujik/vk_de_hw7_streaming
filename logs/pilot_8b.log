@@ -1,0 +1,5 @@
+2026-12-17T13:28:56.119+03:00 warmup qwen3:8b
+2026-12-17T13:29:14.748+03:00 1 {'vacancy_id': 106662282, 'chars': 6402, 'tokens': 2397, 'first': 'whole', 'whole': 'гибрид', 'whole_s': 7.6713, 'n_parts': 4, 'votes': 'не указано|не указано|гибрид|не указано', 'merged': 'гибрид', 'parts_s': 8.3152, 'changed': 0, 'reference': 'гибрид'}
+2026-12-17T13:29:32.909+03:00 2 {'vacancy_id': 106633548, 'chars': 6144, 'tokens': 2150, 'first': 'parts', 'whole': 'удалённо', 'whole_s': 8.7388, 'n_parts': 3, 'votes': 'гибрид|удалённо|не указано', 'merged': 'гибрид', 'parts_s': 9.4182, 'changed': 1, 'reference': 'удалённо'}
+2026-12-17T13:29:49.100+03:00 3 {'vacancy_id': 97320862, 'chars': 5653, 'tokens': 2013, 'first': 'whole', 'whole': 'удалённо', 'whole_s': 7.6044, 'n_parts': 3, 'votes': 'удалённо|гибрид|не указано', 'merged': 'гибрид', 'parts_s': 8.5709, 'changed': 1, 'reference': 'удалённо'}
+http.client.RemoteDisconnected: Remote end closed connection without response

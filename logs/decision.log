@@ -1,0 +1,303 @@
+2026-12-17T13:35:17.824+03:00 start go-decision-v1 qwen3:1.7b
+2026-12-17T13:35:18.018+03:00 read offset=0 vacancy_id=107118795
+2026-12-17T13:35:19.581+03:00 committed=1 vacancy_id=107118795 tokens=712 seconds=1.5625 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:19.581+03:00 read offset=1 vacancy_id=106870480
+2026-12-17T13:35:20.492+03:00 committed=2 vacancy_id=106870480 tokens=671 seconds=0.9108 lead raw= гибрид saved= гибрид
+2026-12-17T13:35:20.492+03:00 read offset=2 vacancy_id=106666239
+2026-12-17T13:35:21.416+03:00 committed=3 vacancy_id=106666239 tokens=767 seconds=0.9237 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:21.416+03:00 read offset=3 vacancy_id=106662282
+2026-12-17T13:35:23.768+03:00 committed=4 vacancy_id=106662282 tokens=2478 seconds=2.3513 middle raw= гибрид saved= гибрид
+2026-12-17T13:35:23.768+03:00 read offset=4 vacancy_id=106633548
+2026-12-17T13:35:26.121+03:00 committed=5 vacancy_id=106633548 tokens=2243 seconds=2.3528 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:26.121+03:00 read offset=5 vacancy_id=106631661
+2026-12-17T13:35:27.499+03:00 committed=6 vacancy_id=106631661 tokens=1495 seconds=1.3777 middle raw= удалённо saved= удалённо
+2026-12-17T13:35:27.499+03:00 read offset=6 vacancy_id=106580478
+2026-12-17T13:35:29.316+03:00 committed=7 vacancy_id=106580478 tokens=1969 seconds=1.8169 senior raw= гибрид saved= гибрид
+2026-12-17T13:35:29.316+03:00 read offset=7 vacancy_id=106563738
+2026-12-17T13:35:30.902+03:00 committed=8 vacancy_id=106563738 tokens=1655 seconds=1.5861 middle raw= гибрид saved= гибрид
+2026-12-17T13:35:30.903+03:00 read offset=8 vacancy_id=106563697
+2026-12-17T13:35:32.269+03:00 committed=9 vacancy_id=106563697 tokens=1312 seconds=1.3669 middle raw= гибрид saved= гибрид
+2026-12-17T13:35:32.270+03:00 read offset=9 vacancy_id=106563679
+2026-12-17T13:35:33.662+03:00 committed=10 vacancy_id=106563679 tokens=1499 seconds=1.3923 middle raw= гибрид saved= гибрид
+2026-12-17T13:35:33.662+03:00 read offset=10 vacancy_id=106563236
+2026-12-17T13:35:35.062+03:00 committed=11 vacancy_id=106563236 tokens=957 seconds=1.4001 middle raw= удалённо saved= удалённо
+2026-12-17T13:35:35.063+03:00 read offset=11 vacancy_id=106411335
+2026-12-17T13:35:35.835+03:00 committed=12 vacancy_id=106411335 tokens=551 seconds=0.7719 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:35.835+03:00 read offset=12 vacancy_id=106408522
+2026-12-17T13:35:36.857+03:00 committed=13 vacancy_id=106408522 tokens=976 seconds=1.0217 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:36.857+03:00 read offset=13 vacancy_id=106406355
+2026-12-17T13:35:37.765+03:00 committed=14 vacancy_id=106406355 tokens=790 seconds=0.9084 lead raw= удалённо saved= удалённо
+2026-12-17T13:35:37.765+03:00 read offset=14 vacancy_id=106402352
+2026-12-17T13:35:38.736+03:00 committed=15 vacancy_id=106402352 tokens=865 seconds=0.9707 junior raw= офис saved= офис
+2026-12-17T13:35:38.736+03:00 read offset=15 vacancy_id=106402245
+2026-12-17T13:35:39.793+03:00 committed=16 vacancy_id=106402245 tokens=549 seconds=1.0567 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:39.793+03:00 read offset=16 vacancy_id=106389783
+2026-12-17T13:35:40.457+03:00 committed=17 vacancy_id=106389783 tokens=445 seconds=0.6634 middle raw= офис saved= офис
+2026-12-17T13:35:40.457+03:00 read offset=17 vacancy_id=106379403
+2026-12-17T13:35:42.551+03:00 committed=18 vacancy_id=106379403 tokens=1884 seconds=2.0937 middle raw= гибрид saved= гибрид
+2026-12-17T13:35:42.551+03:00 read offset=18 vacancy_id=106140983
+2026-12-17T13:35:44.055+03:00 committed=19 vacancy_id=106140983 tokens=1308 seconds=1.5041 middle raw= офис saved= офис
+2026-12-17T13:35:44.055+03:00 read offset=19 vacancy_id=106133559
+2026-12-17T13:35:45.000+03:00 committed=20 vacancy_id=106133559 tokens=821 seconds=0.9441 middle raw= удалённо saved= удалённо
+2026-12-17T13:35:45.000+03:00 read offset=20 vacancy_id=106107356
+2026-12-17T13:35:45.894+03:00 committed=21 vacancy_id=106107356 tokens=819 seconds=0.8941 middle raw= удалённо saved= удалённо
+2026-12-17T13:35:45.894+03:00 read offset=21 vacancy_id=105952629
+2026-12-17T13:35:47.599+03:00 committed=22 vacancy_id=105952629 tokens=1728 seconds=1.7052 middle raw= гибрид saved= гибрид
+2026-12-17T13:35:47.600+03:00 read offset=22 vacancy_id=105952514
+2026-12-17T13:35:48.459+03:00 committed=23 vacancy_id=105952514 tokens=602 seconds=0.8589 middle raw= удалённо saved= удалённо
+2026-12-17T13:35:48.459+03:00 read offset=23 vacancy_id=105912166
+2026-12-17T13:35:49.616+03:00 committed=24 vacancy_id=105912166 tokens=975 seconds=1.1571 senior raw= офис saved= офис
+2026-12-17T13:35:49.616+03:00 read offset=24 vacancy_id=105864179
+2026-12-17T13:35:50.691+03:00 committed=25 vacancy_id=105864179 tokens=783 seconds=1.0743 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:50.691+03:00 read offset=25 vacancy_id=105816104
+2026-12-17T13:35:51.814+03:00 committed=26 vacancy_id=105816104 tokens=844 seconds=1.1227 lead raw= удалённо saved= не указано
+2026-12-17T13:35:51.814+03:00 read offset=26 vacancy_id=105784259
+2026-12-17T13:35:52.718+03:00 committed=27 vacancy_id=105784259 tokens=601 seconds=0.9044 middle raw= удалённо saved= не указано
+2026-12-17T13:35:52.719+03:00 read offset=27 vacancy_id=105692057
+2026-12-17T13:35:54.019+03:00 committed=28 vacancy_id=105692057 tokens=1093 seconds=1.3007 lead raw= удалённо saved= не указано
+2026-12-17T13:35:54.020+03:00 read offset=28 vacancy_id=105673218
+2026-12-17T13:35:55.417+03:00 committed=29 vacancy_id=105673218 tokens=1254 seconds=1.3974 senior raw= удалённо saved= удалённо
+2026-12-17T13:35:55.418+03:00 read offset=29 vacancy_id=104977766
+2026-12-17T13:35:56.478+03:00 committed=30 vacancy_id=104977766 tokens=830 seconds=1.0602 junior raw= удалённо saved= удалённо
+2026-12-17T13:35:56.478+03:00 read offset=30 vacancy_id=104967197
+2026-12-17T13:35:57.645+03:00 committed=31 vacancy_id=104967197 tokens=935 seconds=1.1667 middle raw= гибрид saved= гибрид
+2026-12-17T13:35:57.645+03:00 read offset=31 vacancy_id=104949909
+2026-12-17T13:35:58.519+03:00 committed=32 vacancy_id=104949909 tokens=659 seconds=0.8741 middle raw= удалённо saved= удалённо
+2026-12-17T13:35:58.520+03:00 read offset=32 vacancy_id=104419737
+2026-12-17T13:35:59.381+03:00 committed=33 vacancy_id=104419737 tokens=614 seconds=0.8610 middle raw= удалённо saved= не указано
+2026-12-17T13:35:59.381+03:00 read offset=33 vacancy_id=104004118
+2026-12-17T13:36:00.621+03:00 committed=34 vacancy_id=104004118 tokens=1075 seconds=1.2403 lead raw= офис saved= офис
+2026-12-17T13:36:00.622+03:00 read offset=34 vacancy_id=104003869
+2026-12-17T13:36:01.929+03:00 committed=35 vacancy_id=104003869 tokens=1050 seconds=1.3075 middle raw= офис saved= офис
+2026-12-17T13:36:01.930+03:00 read offset=35 vacancy_id=103973263
+2026-12-17T13:36:03.267+03:00 committed=36 vacancy_id=103973263 tokens=1213 seconds=1.3373 middle raw= гибрид saved= гибрид
+2026-12-17T13:36:03.267+03:00 read offset=36 vacancy_id=102301002
+2026-12-17T13:36:04.439+03:00 committed=37 vacancy_id=102301002 tokens=1006 seconds=1.1716 senior raw= удалённо saved= не указано
+2026-12-17T13:36:04.439+03:00 read offset=37 vacancy_id=102300871
+2026-12-17T13:36:05.498+03:00 committed=38 vacancy_id=102300871 tokens=850 seconds=1.0586 senior raw= удалённо saved= не указано
+2026-12-17T13:36:05.498+03:00 read offset=38 vacancy_id=93233715
+2026-12-17T13:36:06.708+03:00 committed=39 vacancy_id=93233715 tokens=1073 seconds=1.2101 middle raw= офис saved= офис
+2026-12-17T13:36:06.708+03:00 read offset=39 vacancy_id=107271854
+2026-12-17T13:36:07.740+03:00 committed=40 vacancy_id=107271854 tokens=833 seconds=1.0320 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:07.740+03:00 read offset=40 vacancy_id=107268241
+2026-12-17T13:36:09.033+03:00 committed=41 vacancy_id=107268241 tokens=1098 seconds=1.2925 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:09.033+03:00 read offset=41 vacancy_id=107256703
+2026-12-17T13:36:10.633+03:00 committed=42 vacancy_id=107256703 tokens=1480 seconds=1.5998 middle raw= удалённо saved= не указано
+2026-12-17T13:36:10.633+03:00 read offset=42 vacancy_id=107225638
+2026-12-17T13:36:11.414+03:00 committed=43 vacancy_id=107225638 tokens=527 seconds=0.7807 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:11.414+03:00 read offset=43 vacancy_id=107107040
+2026-12-17T13:36:12.508+03:00 committed=44 vacancy_id=107107040 tokens=863 seconds=1.0935 middle raw= офис saved= офис
+2026-12-17T13:36:12.508+03:00 read offset=44 vacancy_id=107056834
+2026-12-17T13:36:13.441+03:00 committed=45 vacancy_id=107056834 tokens=706 seconds=0.9334 senior raw= гибрид saved= гибрид
+2026-12-17T13:36:13.442+03:00 read offset=45 vacancy_id=106789523
+2026-12-17T13:36:14.984+03:00 committed=46 vacancy_id=106789523 tokens=1382 seconds=1.5419 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:14.984+03:00 read offset=46 vacancy_id=106511564
+2026-12-17T13:36:16.424+03:00 committed=47 vacancy_id=106511564 tokens=1187 seconds=1.4397 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:16.424+03:00 read offset=47 vacancy_id=106463673
+2026-12-17T13:36:17.529+03:00 committed=48 vacancy_id=106463673 tokens=935 seconds=1.1050 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:17.529+03:00 read offset=48 vacancy_id=106300076
+2026-12-17T13:36:18.546+03:00 committed=49 vacancy_id=106300076 tokens=849 seconds=1.0169 middle raw= офис saved= офис
+2026-12-17T13:36:18.547+03:00 read offset=49 vacancy_id=106299802
+2026-12-17T13:36:19.379+03:00 committed=50 vacancy_id=106299802 tokens=635 seconds=0.8321 middle raw= офис saved= офис
+2026-12-17T13:36:19.379+03:00 read offset=50 vacancy_id=106068568
+2026-12-17T13:36:20.280+03:00 committed=51 vacancy_id=106068568 tokens=635 seconds=0.9009 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:20.280+03:00 read offset=51 vacancy_id=105880295
+2026-12-17T13:36:21.216+03:00 committed=52 vacancy_id=105880295 tokens=753 seconds=0.9357 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:21.216+03:00 read offset=52 vacancy_id=105815312
+2026-12-17T13:36:22.533+03:00 committed=53 vacancy_id=105815312 tokens=1053 seconds=1.3169 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:22.534+03:00 read offset=53 vacancy_id=105771614
+2026-12-17T13:36:23.960+03:00 committed=54 vacancy_id=105771614 tokens=1307 seconds=1.4260 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:23.960+03:00 read offset=54 vacancy_id=105768596
+2026-12-17T13:36:25.487+03:00 committed=55 vacancy_id=105768596 tokens=1127 seconds=1.5267 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:25.487+03:00 read offset=55 vacancy_id=105032303
+2026-12-17T13:36:26.717+03:00 committed=56 vacancy_id=105032303 tokens=865 seconds=1.2296 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:26.717+03:00 read offset=56 vacancy_id=103573059
+2026-12-17T13:36:28.019+03:00 committed=57 vacancy_id=103573059 tokens=1136 seconds=1.3013 senior raw= удалённо saved= не указано
+2026-12-17T13:36:28.019+03:00 read offset=57 vacancy_id=102167698
+2026-12-17T13:36:29.439+03:00 committed=58 vacancy_id=102167698 tokens=1320 seconds=1.4201 senior raw= удалённо saved= не указано
+2026-12-17T13:36:29.439+03:00 read offset=58 vacancy_id=93315517
+2026-12-17T13:36:30.282+03:00 committed=59 vacancy_id=93315517 tokens=625 seconds=0.8434 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:30.283+03:00 read offset=59 vacancy_id=70940727
+2026-12-17T13:36:31.547+03:00 committed=60 vacancy_id=70940727 tokens=1075 seconds=1.2639 senior raw= гибрид saved= гибрид
+2026-12-17T13:36:31.547+03:00 read offset=60 vacancy_id=107216502
+2026-12-17T13:36:32.329+03:00 committed=61 vacancy_id=107216502 tokens=536 seconds=0.7825 middle raw= офис saved= не указано
+2026-12-17T13:36:32.329+03:00 read offset=61 vacancy_id=107215446
+2026-12-17T13:36:33.221+03:00 committed=62 vacancy_id=107215446 tokens=664 seconds=0.8912 senior raw= удалённо saved= не указано
+2026-12-17T13:36:33.221+03:00 read offset=62 vacancy_id=107212495
+2026-12-17T13:36:34.398+03:00 committed=63 vacancy_id=107212495 tokens=995 seconds=1.1776 lead raw= удалённо saved= удалённо
+2026-12-17T13:36:34.399+03:00 read offset=63 vacancy_id=107212349
+2026-12-17T13:36:35.633+03:00 committed=64 vacancy_id=107212349 tokens=1025 seconds=1.2339 middle raw= удалённо saved= не указано
+2026-12-17T13:36:35.633+03:00 read offset=64 vacancy_id=107212224
+2026-12-17T13:36:36.420+03:00 committed=65 vacancy_id=107212224 tokens=515 seconds=0.7870 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:36.421+03:00 read offset=65 vacancy_id=107206473
+2026-12-17T13:36:37.404+03:00 committed=66 vacancy_id=107206473 tokens=743 seconds=0.9835 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:37.404+03:00 read offset=66 vacancy_id=107205435
+2026-12-17T13:36:38.309+03:00 committed=67 vacancy_id=107205435 tokens=618 seconds=0.9051 junior raw= удалённо saved= удалённо
+2026-12-17T13:36:38.310+03:00 read offset=67 vacancy_id=107204801
+2026-12-17T13:36:39.085+03:00 committed=68 vacancy_id=107204801 tokens=527 seconds=0.7753 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:39.085+03:00 read offset=68 vacancy_id=107195421
+2026-12-17T13:36:40.051+03:00 committed=69 vacancy_id=107195421 tokens=737 seconds=0.9661 senior raw= офис saved= офис
+2026-12-17T13:36:40.052+03:00 read offset=69 vacancy_id=107193034
+2026-12-17T13:36:41.021+03:00 committed=70 vacancy_id=107193034 tokens=738 seconds=0.9688 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:41.021+03:00 read offset=70 vacancy_id=107189923
+2026-12-17T13:36:42.410+03:00 committed=71 vacancy_id=107189923 tokens=1038 seconds=1.3894 lead raw= удалённо saved= удалённо
+2026-12-17T13:36:42.411+03:00 read offset=71 vacancy_id=107187520
+2026-12-17T13:36:43.445+03:00 committed=72 vacancy_id=107187520 tokens=749 seconds=1.0343 middle raw= офис saved= офис
+2026-12-17T13:36:43.446+03:00 read offset=72 vacancy_id=107184195
+2026-12-17T13:36:44.365+03:00 committed=73 vacancy_id=107184195 tokens=659 seconds=0.9194 middle raw= удалённо saved= удалённо
+2026-12-17T13:36:44.366+03:00 read offset=73 vacancy_id=107182359
+2026-12-17T13:36:45.325+03:00 committed=74 vacancy_id=107182359 tokens=699 seconds=0.9598 senior raw= офис saved= не указано
+2026-12-17T13:36:45.326+03:00 read offset=74 vacancy_id=107181321
+2026-12-17T13:36:46.360+03:00 committed=75 vacancy_id=107181321 tokens=773 seconds=1.0341 senior raw= удалённо saved= удалённо
+2026-12-17T13:36:46.360+03:00 read offset=75 vacancy_id=107179778
+2026-12-17T13:38:47.287+03:00 start go-decision-v1 qwen3:1.7b
+2026-12-17T13:38:47.370+03:00 read offset=75 vacancy_id=107179778
+2026-12-17T13:38:48.894+03:00 committed=76 vacancy_id=107179778 tokens=651 seconds=1.5235 senior raw= удалённо saved= удалённо
+2026-12-17T13:38:48.894+03:00 read offset=76 vacancy_id=107179291
+2026-12-17T13:38:50.121+03:00 committed=77 vacancy_id=107179291 tokens=982 seconds=1.2269 middle raw= удалённо saved= удалённо
+2026-12-17T13:38:50.123+03:00 read offset=77 vacancy_id=107177736
+2026-12-17T13:38:51.689+03:00 committed=78 vacancy_id=107177736 tokens=1362 seconds=1.5667 lead raw= удалённо saved= удалённо
+2026-12-17T13:38:51.690+03:00 read offset=78 vacancy_id=107016314
+2026-12-17T13:38:52.778+03:00 committed=79 vacancy_id=107016314 tokens=903 seconds=1.0883 middle raw= гибрид saved= гибрид
+2026-12-17T13:38:52.779+03:00 read offset=79 vacancy_id=107000997
+2026-12-17T13:38:53.740+03:00 committed=80 vacancy_id=107000997 tokens=702 seconds=0.9617 middle raw= удалённо saved= удалённо
+2026-12-17T13:38:53.741+03:00 read offset=80 vacancy_id=106983794
+2026-12-17T13:38:54.831+03:00 committed=81 vacancy_id=106983794 tokens=882 seconds=1.0899 middle raw= удалённо saved= удалённо
+2026-12-17T13:38:54.831+03:00 read offset=81 vacancy_id=106902710
+2026-12-17T13:38:55.953+03:00 committed=82 vacancy_id=106902710 tokens=915 seconds=1.1221 middle raw= удалённо saved= удалённо
+2026-12-17T13:38:55.953+03:00 read offset=82 vacancy_id=106900246
+2026-12-17T13:38:57.006+03:00 committed=83 vacancy_id=106900246 tokens=816 seconds=1.0532 senior raw= удалённо saved= не указано
+2026-12-17T13:38:57.007+03:00 read offset=83 vacancy_id=106892677
+2026-12-17T13:38:58.079+03:00 committed=84 vacancy_id=106892677 tokens=875 seconds=1.0720 senior raw= удалённо saved= удалённо
+2026-12-17T13:38:58.079+03:00 read offset=84 vacancy_id=106736322
+2026-12-17T13:38:59.230+03:00 committed=85 vacancy_id=106736322 tokens=917 seconds=1.1512 senior raw= удалённо saved= удалённо
+2026-12-17T13:38:59.231+03:00 read offset=85 vacancy_id=106472221
+2026-12-17T13:39:00.861+03:00 committed=86 vacancy_id=106472221 tokens=1417 seconds=1.6306 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:00.862+03:00 read offset=86 vacancy_id=106457809
+2026-12-17T13:39:02.196+03:00 committed=87 vacancy_id=106457809 tokens=984 seconds=1.3344 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:02.196+03:00 read offset=87 vacancy_id=106443826
+2026-12-17T13:39:03.642+03:00 committed=88 vacancy_id=106443826 tokens=1164 seconds=1.4457 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:03.643+03:00 read offset=88 vacancy_id=106218008
+2026-12-17T13:39:04.437+03:00 committed=89 vacancy_id=106218008 tokens=490 seconds=0.7940 middle raw= удалённо saved= не указано
+2026-12-17T13:39:04.437+03:00 read offset=89 vacancy_id=106217799
+2026-12-17T13:39:05.494+03:00 committed=90 vacancy_id=106217799 tokens=730 seconds=1.0568 senior raw= гибрид saved= гибрид
+2026-12-17T13:39:05.494+03:00 read offset=90 vacancy_id=106204913
+2026-12-17T13:39:06.819+03:00 committed=91 vacancy_id=106204913 tokens=952 seconds=1.3244 middle raw= офис saved= офис
+2026-12-17T13:39:06.819+03:00 read offset=91 vacancy_id=106194571
+2026-12-17T13:39:07.804+03:00 committed=92 vacancy_id=106194571 tokens=607 seconds=0.9852 middle raw= офис saved= не указано
+2026-12-17T13:39:07.805+03:00 read offset=92 vacancy_id=106021179
+2026-12-17T13:39:09.030+03:00 committed=93 vacancy_id=106021179 tokens=985 seconds=1.2256 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:09.031+03:00 read offset=93 vacancy_id=106018958
+2026-12-17T13:39:10.874+03:00 committed=94 vacancy_id=106018958 tokens=1580 seconds=1.8437 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:10.875+03:00 read offset=94 vacancy_id=106001465
+2026-12-17T13:39:12.015+03:00 committed=95 vacancy_id=106001465 tokens=836 seconds=1.1398 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:12.015+03:00 read offset=95 vacancy_id=105992374
+2026-12-17T13:39:12.970+03:00 committed=96 vacancy_id=105992374 tokens=567 seconds=0.9553 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:12.971+03:00 read offset=96 vacancy_id=105982752
+2026-12-17T13:39:14.107+03:00 committed=97 vacancy_id=105982752 tokens=706 seconds=1.1362 senior raw= офис saved= не указано
+2026-12-17T13:39:14.108+03:00 read offset=97 vacancy_id=105977723
+2026-12-17T13:39:15.520+03:00 committed=98 vacancy_id=105977723 tokens=1105 seconds=1.4124 junior raw= офис saved= офис
+2026-12-17T13:39:15.520+03:00 read offset=98 vacancy_id=105965821
+2026-12-17T13:39:16.686+03:00 committed=99 vacancy_id=105965821 tokens=912 seconds=1.1658 middle raw= удалённо saved= не указано
+2026-12-17T13:39:16.687+03:00 read offset=99 vacancy_id=105952069
+2026-12-17T13:39:17.952+03:00 committed=100 vacancy_id=105952069 tokens=1096 seconds=1.2651 senior raw= удалённо saved= удалённо
+2026-12-17T13:39:17.952+03:00 read offset=100 vacancy_id=105932145
+2026-12-17T13:39:19.089+03:00 committed=101 vacancy_id=105932145 tokens=980 seconds=1.1376 senior raw= удалённо saved= удалённо
+2026-12-17T13:39:19.090+03:00 read offset=101 vacancy_id=105908120
+2026-12-17T13:39:20.270+03:00 committed=102 vacancy_id=105908120 tokens=1035 seconds=1.1806 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:20.271+03:00 read offset=102 vacancy_id=105901787
+2026-12-17T13:39:21.313+03:00 committed=103 vacancy_id=105901787 tokens=823 seconds=1.0420 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:21.313+03:00 read offset=103 vacancy_id=105901615
+2026-12-17T13:39:22.371+03:00 committed=104 vacancy_id=105901615 tokens=814 seconds=1.0579 senior raw= удалённо saved= удалённо
+2026-12-17T13:39:22.371+03:00 read offset=104 vacancy_id=105848592
+2026-12-17T13:39:23.302+03:00 committed=105 vacancy_id=105848592 tokens=731 seconds=0.9312 senior raw= удалённо saved= удалённо
+2026-12-17T13:39:23.302+03:00 read offset=105 vacancy_id=105848431
+2026-12-17T13:39:24.245+03:00 committed=106 vacancy_id=105848431 tokens=736 seconds=0.9427 senior raw= удалённо saved= удалённо
+2026-12-17T13:39:24.245+03:00 read offset=106 vacancy_id=105762837
+2026-12-17T13:39:25.273+03:00 committed=107 vacancy_id=105762837 tokens=807 seconds=1.0275 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:25.273+03:00 read offset=107 vacancy_id=105754434
+2026-12-17T13:39:26.464+03:00 committed=108 vacancy_id=105754434 tokens=996 seconds=1.1904 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:26.464+03:00 read offset=108 vacancy_id=105754191
+2026-12-17T13:39:27.830+03:00 committed=109 vacancy_id=105754191 tokens=1253 seconds=1.3661 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:27.831+03:00 read offset=109 vacancy_id=105745376
+2026-12-17T13:39:29.015+03:00 committed=110 vacancy_id=105745376 tokens=1039 seconds=1.1842 middle raw= офис saved= офис
+2026-12-17T13:39:29.015+03:00 read offset=110 vacancy_id=105724994
+2026-12-17T13:39:29.848+03:00 committed=111 vacancy_id=105724994 tokens=594 seconds=0.8330 lead raw= гибрид saved= гибрид
+2026-12-17T13:39:29.849+03:00 read offset=111 vacancy_id=105654751
+2026-12-17T13:39:31.415+03:00 committed=112 vacancy_id=105654751 tokens=1308 seconds=1.5663 senior raw= гибрид saved= гибрид
+2026-12-17T13:39:31.416+03:00 read offset=112 vacancy_id=105517297
+2026-12-17T13:39:32.679+03:00 committed=113 vacancy_id=105517297 tokens=939 seconds=1.2631 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:32.679+03:00 read offset=113 vacancy_id=105378532
+2026-12-17T13:39:33.743+03:00 committed=114 vacancy_id=105378532 tokens=845 seconds=1.0641 middle raw= офис saved= офис
+2026-12-17T13:39:33.744+03:00 read offset=114 vacancy_id=105375081
+2026-12-17T13:39:34.659+03:00 committed=115 vacancy_id=105375081 tokens=639 seconds=0.9150 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:34.659+03:00 read offset=115 vacancy_id=104692994
+2026-12-17T13:39:35.922+03:00 committed=116 vacancy_id=104692994 tokens=921 seconds=1.2634 senior raw= гибрид saved= гибрид
+2026-12-17T13:39:35.923+03:00 read offset=116 vacancy_id=104550650
+2026-12-17T13:39:37.158+03:00 committed=117 vacancy_id=104550650 tokens=993 seconds=1.2347 lead raw= удалённо saved= удалённо
+2026-12-17T13:39:37.158+03:00 read offset=117 vacancy_id=104067744
+2026-12-17T13:39:38.709+03:00 committed=118 vacancy_id=104067744 tokens=1462 seconds=1.5513 senior raw= удалённо saved= не указано
+2026-12-17T13:39:38.710+03:00 read offset=118 vacancy_id=103488996
+2026-12-17T13:39:39.663+03:00 committed=119 vacancy_id=103488996 tokens=697 seconds=0.9534 middle raw= офис saved= офис
+2026-12-17T13:39:39.663+03:00 read offset=119 vacancy_id=102901636
+2026-12-17T13:39:40.748+03:00 committed=120 vacancy_id=102901636 tokens=876 seconds=1.0848 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:40.749+03:00 read offset=120 vacancy_id=97320862
+2026-12-17T13:39:42.873+03:00 committed=121 vacancy_id=97320862 tokens=2106 seconds=2.1241 senior raw= удалённо saved= удалённо
+2026-12-17T13:39:42.873+03:00 read offset=121 vacancy_id=97237017
+2026-12-17T13:39:43.923+03:00 committed=122 vacancy_id=97237017 tokens=868 seconds=1.0497 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:43.923+03:00 read offset=122 vacancy_id=93308522
+2026-12-17T13:39:45.021+03:00 committed=123 vacancy_id=93308522 tokens=897 seconds=1.0978 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:45.021+03:00 read offset=123 vacancy_id=93308229
+2026-12-17T13:39:46.024+03:00 committed=124 vacancy_id=93308229 tokens=806 seconds=1.0023 senior raw= гибрид saved= гибрид
+2026-12-17T13:39:46.024+03:00 read offset=124 vacancy_id=93307572
+2026-12-17T13:39:47.085+03:00 committed=125 vacancy_id=93307572 tokens=869 seconds=1.0610 middle raw= офис saved= офис
+2026-12-17T13:39:47.085+03:00 read offset=125 vacancy_id=92475709
+2026-12-17T13:39:48.308+03:00 committed=126 vacancy_id=92475709 tokens=1102 seconds=1.2232 middle raw= офис saved= офис
+2026-12-17T13:39:48.309+03:00 read offset=126 vacancy_id=91625371
+2026-12-17T13:39:49.290+03:00 committed=127 vacancy_id=91625371 tokens=724 seconds=0.9817 middle raw= гибрид saved= гибрид
+2026-12-17T13:39:49.290+03:00 read offset=127 vacancy_id=90428617
+2026-12-17T13:39:50.403+03:00 committed=128 vacancy_id=90428617 tokens=771 seconds=1.1121 senior raw= гибрид saved= гибрид
+2026-12-17T13:39:50.403+03:00 read offset=128 vacancy_id=82062804
+2026-12-17T13:39:51.502+03:00 committed=129 vacancy_id=82062804 tokens=869 seconds=1.0988 senior raw= офис saved= офис
+2026-12-17T13:39:51.502+03:00 read offset=129 vacancy_id=107157002
+2026-12-17T13:39:52.582+03:00 committed=130 vacancy_id=107157002 tokens=660 seconds=1.0802 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:52.583+03:00 read offset=130 vacancy_id=107154505
+2026-12-17T13:39:54.109+03:00 committed=131 vacancy_id=107154505 tokens=1355 seconds=1.5265 senior raw= гибрид saved= гибрид
+2026-12-17T13:39:54.110+03:00 read offset=131 vacancy_id=107154152
+2026-12-17T13:39:55.620+03:00 committed=132 vacancy_id=107154152 tokens=1336 seconds=1.5105 senior raw= гибрид saved= гибрид
+2026-12-17T13:39:55.621+03:00 read offset=132 vacancy_id=107148667
+2026-12-17T13:39:56.526+03:00 committed=133 vacancy_id=107148667 tokens=638 seconds=0.9044 junior raw= удалённо saved= не указано
+2026-12-17T13:39:56.526+03:00 read offset=133 vacancy_id=107139714
+2026-12-17T13:39:57.625+03:00 committed=134 vacancy_id=107139714 tokens=834 seconds=1.0989 senior raw= удалённо saved= удалённо
+2026-12-17T13:39:57.625+03:00 read offset=134 vacancy_id=107136868
+2026-12-17T13:39:58.588+03:00 committed=135 vacancy_id=107136868 tokens=777 seconds=0.9625 senior raw= офис saved= офис
+2026-12-17T13:39:58.588+03:00 read offset=135 vacancy_id=107136264
+2026-12-17T13:39:59.694+03:00 committed=136 vacancy_id=107136264 tokens=950 seconds=1.1065 middle raw= удалённо saved= удалённо
+2026-12-17T13:39:59.695+03:00 read offset=136 vacancy_id=107132813
+2026-12-17T13:40:00.703+03:00 committed=137 vacancy_id=107132813 tokens=787 seconds=1.0078 senior raw= удалённо saved= удалённо
+2026-12-17T13:40:00.703+03:00 read offset=137 vacancy_id=107131357
+2026-12-17T13:40:01.548+03:00 committed=138 vacancy_id=107131357 tokens=620 seconds=0.8449 middle raw= удалённо saved= удалённо
+2026-12-17T13:40:01.548+03:00 read offset=138 vacancy_id=107131116
+2026-12-17T13:40:02.436+03:00 committed=139 vacancy_id=107131116 tokens=643 seconds=0.8885 senior raw= удалённо saved= удалённо
+2026-12-17T13:40:02.437+03:00 read offset=139 vacancy_id=107130868
+2026-12-17T13:40:03.526+03:00 committed=140 vacancy_id=107130868 tokens=927 seconds=1.0892 senior raw= удалённо saved= удалённо
+2026-12-17T13:40:03.526+03:00 read offset=140 vacancy_id=107129315
+2026-12-17T13:40:04.716+03:00 committed=141 vacancy_id=107129315 tokens=1052 seconds=1.1900 middle raw= гибрид saved= гибрид
+2026-12-17T13:40:04.716+03:00 read offset=141 vacancy_id=107124725
+2026-12-17T13:40:06.205+03:00 committed=142 vacancy_id=107124725 tokens=1337 seconds=1.4883 lead raw= гибрид saved= гибрид
+2026-12-17T13:40:06.205+03:00 read offset=142 vacancy_id=107120680
+2026-12-17T13:40:07.422+03:00 committed=143 vacancy_id=107120680 tokens=1034 seconds=1.2175 lead raw= гибрид saved= гибрид
+2026-12-17T13:40:07.423+03:00 read offset=143 vacancy_id=107117875
+2026-12-17T13:40:08.246+03:00 committed=144 vacancy_id=107117875 tokens=604 seconds=0.8231 middle raw= удалённо saved= удалённо
+2026-12-17T13:40:08.246+03:00 read offset=144 vacancy_id=107114982
+2026-12-17T13:40:09.105+03:00 committed=145 vacancy_id=107114982 tokens=612 seconds=0.8591 senior raw= удалённо saved= не указано
+2026-12-17T13:40:09.105+03:00 read offset=145 vacancy_id=107114823
+2026-12-17T13:40:10.791+03:00 committed=146 vacancy_id=107114823 tokens=1593 seconds=1.6860 middle raw= гибрид saved= гибрид
+2026-12-17T13:40:10.792+03:00 read offset=146 vacancy_id=107114183
+2026-12-17T13:40:11.677+03:00 committed=147 vacancy_id=107114183 tokens=664 seconds=0.8859 senior raw= удалённо saved= не указано
+2026-12-17T13:40:11.678+03:00 read offset=147 vacancy_id=107106150
+2026-12-17T13:40:12.663+03:00 committed=148 vacancy_id=107106150 tokens=782 seconds=0.9856 junior raw= удалённо saved= удалённо
+2026-12-17T13:40:12.664+03:00 read offset=148 vacancy_id=107078912
+2026-12-17T13:40:14.421+03:00 committed=149 vacancy_id=107078912 tokens=1618 seconds=1.7575 senior raw= гибрид saved= гибрид
+2026-12-17T13:40:14.422+03:00 read offset=149 vacancy_id=103242934
+2026-12-17T13:40:15.621+03:00 committed=150 vacancy_id=103242934 tokens=1050 seconds=1.1993 middle raw= удалённо saved= удалённо

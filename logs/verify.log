@@ -1,0 +1,10 @@
+2026-12-17T13:40:18.785+03:00 streaming.go_answers snapshot 6288977566654338639 snapshots 30
+vacancies rows=150 distinct=150 missing=0 extra=0 duplicate_ids=0
+answers rows=150 distinct=150 missing=0 extra=0 duplicate_ids=0
+iceberg rows=150 distinct=150 missing=0 extra=0 duplicate_ids=0
+order and content: OK; answers == Iceberg: OK
+end=150 committed=150 lag=0
+grade {'senior': 55, 'lead': 12, 'middle': 77, 'junior': 6}
+work_format {'удалённо': 73, 'гибрид': 34, 'офис': 21, 'не указано': 22}
+model {'qwen3:1.7b': 150}
+2026-12-17T13:40:19.909+03:00 CSV readback: OK runs/main/results/answers.csv

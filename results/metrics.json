@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "whole_seconds": 30.0627,
+    "parts_seconds": 37.7301,
+    "time_ratio": 1.255,
+    "part_requests": 48,
+    "changed": 8,
+    "whole_matches": 4,
+    "merged_matches": 10
+  },
+  "experiment": {
+    "whole_seconds": 36.213,
+    "parts_seconds": 48.5478,
+    "time_ratio": 1.3406,
+    "part_requests": 48,
+    "changed": 2,
+    "whole_matches": 16,
+    "merged_matches": 14
+  },
+  "reference_count": 20,
+  "stream_matches": 19,
+  "changed_by_filter": 22,
+  "committed": 150,
+  "restart_offset": 75,
+  "repeated_read_id": 107179778,
+  "pause_seconds": 120.024,
+  "active_seconds": 176.593,
+  "active_per_min": 50.96,
+  "total_seconds": 299.355,
+  "total_per_min": 30.06,
+  "lag_samples": 61,
+  "lag_during_pause": 75,
+  "pause_samples": 24,
+  "final_lag": 0
+}

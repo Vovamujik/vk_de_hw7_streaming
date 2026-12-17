@@ -1,0 +1,12 @@
+[project]
+name = "de-hw7-streaming"
+version = "0.1.0"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+  "pyiceberg[pyarrow,pyiceberg-core,sql-sqlite]==0.12.0",
+  "confluent-kafka>=2.6,<3",
+  "jsonschema[format-nongpl]>=4.23,<5",
+]
+
+[tool.ruff]
+line-length = 108
